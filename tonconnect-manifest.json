@@ -1,7 +1,7 @@
 {
   "url": "https://github.com/jenyok3/AbuseAppRust",
   "name": "AbuseApp",
-  "iconUrl": "https://avatars.githubusercontent.com/u/1?s=256",
+  "iconUrl": "https://cdn.jsdelivr.net/gh/jenyok3/AbuseApp-manifest@main/icon.png",
   "termsOfUseUrl": "https://github.com/jenyok3/AbuseAppRust",
   "privacyPolicyUrl": "https://github.com/jenyok3/AbuseAppRust",
   "universalLink": "abuseapp://tonconnect"
